@@ -1,0 +1,85 @@
+/* Estilo geral da página (fundo pergaminho / areia clara) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    background-color: #f5efe2;
+    /* MÉTODO 2: Nome da cor */
+    color: black;
+}
+
+/* Cabeçalho (verde-musgo profundo inspirado no visual de Steel Ball Run) */
+header {
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    background-color: #2f4f3e;
+    /* MÉTODO 2: Nome da cor */
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    border-bottom: 4px solid #c9973b;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    color: #e6dcc8;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 820px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    /* MÉTODO 2: Nome da cor */
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    border-left: 6px solid #6d4c7d;
+}
+
+h2, h3 {
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    color: #5b3a6b;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Imagens */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 16px auto 4px auto;
+    border-radius: 6px;
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    border: 2px solid #c9973b;
+}
+
+/* Rodapé */
+footer {
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    background-color: #243c30;
+    /* MÉTODO 2: Nome da cor */
+    color: white;
+    text-align: center;
+    padding: 16px;
+    margin-top: 30px;
+    font-size: 14px;
+    /* MÉTODO 1: Código Hexadecimal (#) */
+    border-top: 4px solid #6d4c7d;
+}
