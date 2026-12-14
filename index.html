@@ -1,53 +1,104 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JoJo's Bizarre Adventure - Parte 7: Steel Ball Run</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JoJo's Bizarre Adventure: Steel Ball Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Steel Ball Run (Parte 7)</h1>
-        <p>JoJo's Bizarre Adventure — Corrida Através da América do Norte em 1890</p>
-    </header>
+  <!-- Cabeçalho / Hero -->
+  <header class="hero">
+    <div class="container hero-content">
+      <img 
+        src="imagens/logo-sbr.png" 
+        alt="Logo Steel Ball Run" 
+        class="sbr-logo"
+      >
+      <p class="subtitle">25 de Setembro de 1890 • De San Diego a Nova York • 6.000 km</p>
+      <p class="hero-desc">
+        A maior corrida de cavalos da história americana esconde uma conspiração sombria pelo poder absoluto.
+      </p>
+      <a href="#dupla" class="btn-gold">Explorar a Jornada</a>
+    </div>
+  </header>
 
-    <main>
-        <section class="card">
-            <h2>A Corrida e o Giro</h2>
-            <p>
-                Ambientada em 1890, a Parte 7 de JoJo's Bizarre Adventure acompanha uma corrida 
-                de cavalos de longa distância que cruza os Estados Unidos, de San Diego, na 
-                Califórnia, até Nova York.
-            </p>
-            <p>
-                A trama gira em torno de Johnny Joestar, um ex-jóquei paraplégico, e Gyro Zeppeli, 
-                um carrasco napolitano mestre na técnica do Giro (Spin), que usa esferas de aço 
-                em combate e busca vencer a prova.
-            </p>
-            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=700" alt="Cavalo em campo aberto remetendo à corrida de Steel Ball Run">
-        </section>
+  <!-- Seção: A Dupla Lendária -->
+  <section id="dupla" class="section">
+    <div class="container">
+      <h2 class="section-title">A Dupla Lendária</h2>
+      <div class="duo-grid">
+        
+        <!-- Moldura da Imagem -->
+        <div class="duo-image-card">
+          <img 
+            src="imagens/johnny-gyro.jpg" 
+            alt="Gyro Zeppeli segurando Johnny Joestar" 
+            class="duo-photo"
+          >
+          <div class="image-caption">
+            <span>Gyro Zeppeli &amp; Johnny Joestar</span>
+          </div>
+        </div>
 
-        <section class="card">
-            <h3>Stands, Estratégia e Rivalidades</h3>
+        <!-- Perfis -->
+        <div class="duo-info">
+          <div class="character-card">
+            <h3>Johnny Joestar</h3>
+            <span class="tag">Stand: Tusk (Acts 1–4)</span>
             <p>
-                Assim como nas partes anteriores da franquia, os participantes enfrentam adversários 
-                perigosos ao longo do trajeto, envolvendo batalhas estratégicas, habilidades de 
-                Stand e disputas pelos segredos por trás da corrida.
+              Ex-jóquei prodígio paraplégico que encontra nas Esferas de Aço de Gyro a esperança de voltar a andar e redimir seu passado.
             </p>
-            <p>
-                A combinação entre percurso geográfico extenso, evolução dos personagens e o 
-                sistema do Giro faz de Steel Ball Run um dos arcos mais marcantes da obra.
-            </p>
-            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Estrada e paisagem ampla lembrando a travessia pelo interior dos Estados Unidos">
-        </section>
-    </main>
+          </div>
 
-    <footer>
-        <p>Projeto Escolar — JoJo's Bizarre Adventure: Steel Ball Run</p>
-        <p>HTML &amp; CSS | 1º Ano</p>
-    </footer>
+          <div class="character-card">
+            <h3>Gyro Zeppeli</h3>
+            <span class="tag">Técnica: Spin &amp; Ball Breaker</span>
+            <p>
+              Executor vindo do Reino de Nápoles que participa da corrida para conquistar a anistia de um garoto condenado injustamente.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção: O Spin e a Proporção Áurea -->
+  <section id="spin" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">A Arte do Spin &amp; O Retângulo Áureo</h2>
+      <div class="cards-row">
+        <div class="feature-card">
+          <h3>Rotação Infinita</h3>
+          <p>
+            Transmitida pela família Zeppeli, a técnica utiliza a rotação perfeita baseada na natureza para gerar energia capaz de atravessar dimensões.
+          </p>
+        </div>
+        <div class="feature-card">
+          <h3>O Cadáver Santo</h3>
+          <p>
+            Espalhadas pelo trajeto da corrida, as relíquias concedem habilidades Stand e são o verdadeiro objetivo do presidente Funny Valentine.
+          </p>
+        </div>
+        <div class="feature-card">
+          <h3>9 Etapas Brutais</h3>
+          <p>
+            Desertos escaldantes, nevascas nas Montanhas Rochosas e emboscadas de assassinos a cada checkpoint rumo à linha de chegada.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <p>JoJo's Bizarre Adventure Part 7: Steel Ball Run • Hirohiko Araki</p>
+  </footer>
 
 </body>
 </html>
